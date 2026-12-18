@@ -1,0 +1,27 @@
+print("hello world!")
+print('hello world!')
+print("hello world!")
+print("hello world!")
+print("hello world")
+print('men dasturchiman')
+print("bugun 'phyton' o'rgandim")
+print("u 'salom' dedi")
+print("bu mening 'birinchi' kodim")
+print('men "phyton" organaman')
+print(5+2)
+print(10-32)
+print(6**2)
+print(20/1)
+print(17%2)
+print(5+3, "5+3=" )
+print("natija:", 8*9)
+print('yoshim:' +20)
+print("3*4=",3*4)
+print("javob:"(10+5)*2)
+
+
+
+
+print("assalomu aleykum")
+print('hayrli topng')
+print(2+4*2)
